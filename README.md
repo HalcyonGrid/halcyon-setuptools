@@ -1,3 +1,5 @@
+> **This repository has moved.** `hc-database` is now part of the Halcyon repository (`HalcyonGrid/halcyon`, `tools/Halcyon.Database`), and this repository is retired. See [MOVED.md](MOVED.md).
+
 # halcyon-setuptools
 
 Build Status
